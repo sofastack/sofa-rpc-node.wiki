@@ -1,1 +1,1 @@
-Welcome to the sofa-rpc-node wiki!
+到语雀持续更新 https://www.yuque.com/egg/nodejs/dklip5 
